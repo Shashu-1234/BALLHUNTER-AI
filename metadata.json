@@ -1,0 +1,6 @@
+{
+  "name": "BallHunter AI",
+  "description": "BALLHUNTER AI™: Intelligent lost-ball recovery system powered by edge computer vision and probabilistic terrain heatmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
